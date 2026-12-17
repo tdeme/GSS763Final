@@ -1,0 +1,5 @@
+{
+    "clifford_ids": "./arrays.npz#clifford_ids",
+    "state_bits": "./arrays.npz#state_bits",
+    "depths": "./arrays.npz#depths"
+}
